@@ -1,6 +1,6 @@
 [package]
 name = "hello-toolwindow"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 description = "Sample Intelicraft plugin: a Tools menu action, a notification, a tool window and a settings page"

@@ -20,7 +20,7 @@ The component is `target/wasm32-wasip2/release/hello_toolwindow.wasm`.
 ## Releasing
 
 Publishing a GitHub release tagged `v<version>` (the `version` in
-`plugin.toml`) runs the [publish workflow](https://github.com/InteliCraft/plugins#publishing-a-plugin),
+`plugin.toml`) runs [`InteliCraft/actions/publish`](https://github.com/InteliCraft/actions),
 which builds the plugin, packs `hello-toolwindow-<version>.zip`, attests it
 and attaches it to the release.
 

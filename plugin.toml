@@ -1,6 +1,6 @@
 id = "hello-toolwindow"
 name = "Hello Tool Window"
-version = "0.2.0"
+version = "0.2.1"
 description = "Sample plugin: an action in the Tools menu, a notification, a tool window with a counter, and a settings page."
 authors = ["Intelicraft contributors"]
 license = "MIT OR Apache-2.0"

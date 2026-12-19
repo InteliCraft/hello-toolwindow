@@ -1,0 +1,19 @@
+[package]
+name = "hello-toolwindow"
+version = "0.2.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Sample Intelicraft plugin: a Tools menu action, a notification, a tool window and a settings page"
+repository = "https://github.com/InteliCraft/hello-toolwindow"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+plugin-sdk = { git = "https://github.com/InteliCraft/editor", rev = "ed83f2259d0e4052fd09d88a18fa702f904ec2b7" }
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

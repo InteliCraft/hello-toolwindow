@@ -1,0 +1,13 @@
+name: Release
+on:
+  release:
+    types: [published]
+jobs:
+  publish:
+    uses: InteliCraft/plugins/.github/workflows/publish.yml@main
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    with:
+      package: hello-toolwindow
